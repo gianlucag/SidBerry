@@ -13,7 +13,7 @@ This repo contains an adaptation of SidBerry that includes playing SID files ove
 ## Building SidBerry ##
 Examples:
 ```shell
-git clone --recurse-submodules git@github.com:LouDnl/SidBerry.git
+git clone --recurse-submodules git@github.com:LouDnl/SidBerry_usbsid.git
 # Compile with
 cmake -S . -B build && cmake --build build --parallel $(nproc)
 # Install with
